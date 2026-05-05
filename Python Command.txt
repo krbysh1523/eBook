@@ -1,0 +1,17 @@
+Python Command
+
+1.Virtual Environment
+    a) go to folder and run below
+    b) python -m venv venv
+
+2.Start Virtual
+    a) to to folder and run below
+    b) venv\Scripts\activate
+    c) (venv) confirm it.
+
+3.Deativate Virtual
+    a) deactivate
+
+4. Upgrading PIP
+    pip install --upgrade pip
+    python.exe -m pip install --upgrade pip
